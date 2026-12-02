@@ -1,0 +1,51 @@
+# ─── Secrets: never commit these ─────────────────────────────
+.env
+*.env
+!.env.example
+!*.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+*.keyfile
+luks*key*
+recovery-key*
+secrets/
+tailscale/*authkey*
+
+# ─── Data: belongs on the server, not in Git ──────────────────
+data/
+backup/
+backups/
+dumps/
+*.sql.gz
+*.dump
+*.tar
+*.tar.gz
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+# Photos, videos and music (example files for docs go in docs/img/)
+*.jpg
+*.jpeg
+*.heic
+*.png
+*.mp4
+*.mov
+*.flac
+*.mp3
+!docs/img/**
+
+# ─── Logs and editor/OS clutter ───────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
